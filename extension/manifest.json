@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Enhancer",
+  "version": "1.0",
+  "description": "Enhance and score your AI prompts using Groq models.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["http://localhost:5000/*"]
+}
